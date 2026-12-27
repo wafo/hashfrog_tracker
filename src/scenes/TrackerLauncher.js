@@ -19,6 +19,7 @@ const baseURL = process.env.PUBLIC_URL;
 const GENERATOR_VERSION = process.env.REACT_APP_GENERATOR_VERSION;
 
 const PRESETS = SettingStringsJSON.presets || [];
+const DEFAULT_PRESET = PRESETS.find((preset) => preset.value === SettingStringsJSON.defaultPreset);
 const CURRENT_ACTIVE_VERSION = SettingStringsJSON.currentActiveVersion || "9.0.0";
 const GENERATOR_VERSIONS = SettingStringsJSON.supportedVersions || ["9.0.0"];
 
@@ -39,6 +40,20 @@ function getSessionLayout(session) {
     console.warn("Saved session has an unreadable layout:", err);
     return null;
   }
+}
+
+/**
+ * Picks the settings string and generator version the launcher opens with.
+ * @param {string} savedString - The saved settings string, empty when there is none.
+ * @param {string} savedVersion - The saved generator version.
+ * @returns {{settingsString: string, generatorVersion: string}} The matching string and version.
+ */
+function getInitialSettings(savedString, savedVersion) {
+  if (!savedString.trim() && DEFAULT_PRESET) {
+    const { settingsString, generatorVersion } = DEFAULT_PRESET;
+    return { settingsString, generatorVersion };
+  }
+  return { settingsString: savedString, generatorVersion: savedVersion || CURRENT_ACTIVE_VERSION };
 }
 
 const TrackerLauncher = () => {
@@ -71,9 +86,9 @@ const TrackerLauncher = () => {
     generator_version: cachedGeneratorVersion,
   } = useSettingsString();
 
-  const [settingsString, setSettingsString] = useState(
-    () => cachedSettingsString || ""
-  );
+  const [initialSettings] = useState(() => getInitialSettings(cachedSettingsString, cachedGeneratorVersion));
+
+  const [settingsString, setSettingsString] = useState(initialSettings.settingsString);
   const debouncedString = useDebounce(settingsString, 300);
 
   // Mirror the field into localStorage, but only once the user has actually edited it.
@@ -83,14 +98,9 @@ const TrackerLauncher = () => {
     setSettingsStringCache(debouncedString);
   }, [debouncedString, setSettingsStringCache]);
 
-  const [generatorVersion, setGeneratorVersion] = useState(
-    () => cachedGeneratorVersion || CURRENT_ACTIVE_VERSION
-  );
+  const [generatorVersion, setGeneratorVersion] = useState(initialSettings.generatorVersion);
   const [isCustomVersion, setIsCustomVersion] = useState(
-    () => {
-      const version = cachedGeneratorVersion || CURRENT_ACTIVE_VERSION;
-      return version && !SELECTABLE_VERSIONS.includes(version);
-    }
+    () => !SELECTABLE_VERSIONS.includes(initialSettings.generatorVersion)
   );
   const debouncedVersion = useDebounce(generatorVersion, 300);
 

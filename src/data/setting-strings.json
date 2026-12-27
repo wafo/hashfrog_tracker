@@ -18,7 +18,15 @@
       "value": "devFenhl_"
     }
   ],
+  "defaultPreset": "tournament_s10",
   "presets": [
+    {
+      "label": "Tournament S10",
+      "value": "tournament_s10",
+      "generatorVersion": "9.1.0",
+      "settingsString": "BSAWDNCAX2TB2WCHGAB3L62ANAEACAAAJAAACACA2DAAGXMAASASETSAAFAALFAAAC2ANSG6BAKS6WH3LANAFJKGXVFAAACAJQBAASA4VFEYB6PAJS2BLCSHAAABAFCED3AB",
+      "description": "The official tournament settings for S10."
+    },
     {
       "label": "Mentor 2026",
       "value": "mentor_2026",
@@ -74,13 +82,6 @@
       "generatorVersion": "Dev-Fenhl v9.1.10-6",
       "settingsString": "EAC2VSQAWCBDDSSLENNACUXJ22A6AWAEAAASAAEAAECDCA2VCAGXMAAUASKCBBALASJA2KTHFAASAGADWBRAJSD8EJQ4VNFAGSCWEV43CAAAAAST5HCJ9YSAGSHDABA8AAEHJAJTA3JGJ",
       "description": "The official settings for Slugs Triforce Hunt."
-    },
-    {
-      "label": "Tournament S9",
-      "value": "tournament_s9",
-      "generatorVersion": "9.0.0",
-      "settingsString": "BSAWDNCAX2TB2WCHGAB3L62ANAEACAAAJAEACACA2DAAGXMAASASECCAWAATSLBAASAGADWBRAJSD8EJQ4VNFAGSCWEV43CAAABAEZAAVHC2HMJAD25ASATBUDWEARAAACALEJGUBC",
-      "description": "The official tournament settings for S9."
     },
     {
       "label": "Scrubs S7",
