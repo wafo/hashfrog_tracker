@@ -3,26 +3,53 @@
    "layoutConfig":{
       "name":"HashFrog",
       "backgroundColor":"#000",
-      "width":325,
-      "height":650,
+      "width":370,
+      "height":699,
       "fontFamily":null,
       "fontSize":null,
       "fontColor":null
    },
    "components":[
       {
-         "id":"80104bad45684265a7c638b0af398c6d",
+         "id":"b7c52ce0f0a24c5c8b1f3f7a4f0c9d12",
          "type":"table",
          "position":[
-            5,
-            5
+            8,
+            5.5
          ],
-         "columns":10,
-         "padding":"3px",
+         "columns":3,
+         "padding":"4px 4.5px",
          "elements":[
             "kokiri_sword",
             "master_sword",
             "biggoron_sword",
+            "deku_shield",
+            "hylian_shield",
+            "mirror_shield",
+            "strength",
+            "tunic_goron",
+            "tunic_zora",
+            "magic",
+            "boots_iron",
+            "boots_hover"
+         ],
+         "elementsSize":[
+            25,
+            25
+         ],
+         "displayName":"Equipment",
+         "elementId":"a081121b16f84366bf16e16ca90cd23f"
+      },
+      {
+         "id":"80104bad45684265a7c638b0af398c6d",
+         "type":"table",
+         "position":[
+            8,
+            126.5
+         ],
+         "columns":7,
+         "padding":"4px 4.5px",
+         "elements":[
             "sticks",
             "nuts",
             "bombs",
@@ -30,9 +57,6 @@
             "fire_arrows",
             "dins",
             "rutos_letter",
-            "deku_shield",
-            "hylian_shield",
-            "mirror_shield",
             "slingshot",
             "progressive_ocarina",
             "bombchus",
@@ -40,9 +64,6 @@
             "ice_arrows",
             "farores",
             "bottle_all",
-            "strength",
-            "tunic_goron",
-            "tunic_zora",
             "boomerang",
             "lens",
             "beans",
@@ -50,30 +71,27 @@
             "light_arrows",
             "nayrus",
             "wallet",
-            "magic",
-            "boots_iron",
-            "boots_hover",
             "scale",
             "gerudo_card",
             "trade_3",
-            "trade_2"
+            "trade_4"
          ],
          "elementsSize":[
             25,
             25
          ],
-         "displayName":"Items & Equipment",
+         "displayName":"Items",
          "elementId":"a081121b16f84366bf16e16ca90cd23f"
       },
       {
          "id":"7717af26740543a88a97e44df5f73a9f",
          "type":"table",
          "position":[
-            140,
-            4
+            145,
+            6.5
          ],
          "columns":6,
-         "padding":"4px 3px",
+         "padding":"5px 3.5px",
          "elements":[
             "song_lullaby",
             "song_epona",
@@ -99,11 +117,11 @@
          "id":"b0ee7a5ef1e44537b0b63ec133ecfa73",
          "type":"table",
          "position":[
-            220,
-            4
+            225,
+            7.5
          ],
          "columns":7,
-         "padding":"4px 2px",
+         "padding":"5px 2.5px",
          "elements":[
             "keys_forest",
             "keys_fire",
@@ -131,11 +149,11 @@
          "id":"213089d787b6474e9fc38eabbd0bf876",
          "type":"table",
          "position":[
-            125,
-            190
+            162,
+            211
          ],
          "columns":1,
-         "padding":"10px",
+         "padding":"14px 5px",
          "elements":[
             "medallion_purple",
             "medallion_orange"
@@ -151,11 +169,11 @@
          "id":"4c5956dab6fc4c1c982b6b177b056ac4",
          "type":"table",
          "position":[
-            105,
-            230
+            136,
+            250
          ],
          "columns":1,
-         "padding":"9px 10px",
+         "padding":"14px 5px",
          "elements":[
             "medallion_yellow",
             "go_mode",
@@ -172,11 +190,11 @@
          "id":"0459f7c8af964c19ada38424cce02532",
          "type":"table",
          "position":[
-            125,
-            270
+            162,
+            289
          ],
          "columns":1,
-         "padding":"10px",
+         "padding":"14px 5px",
          "elements":[
             "medallion_green",
             "medallion_red"
@@ -193,11 +211,11 @@
          "type":"table",
          "displayName":"Spiritual Stones",
          "position":[
-            235,
-            191
+            136,
+            330
          ],
-         "columns":3,
-         "padding":"8px",
+         "columns":1,
+         "padding":"14px 5px",
          "elements":[
             "stone_kokiri",
             "stone_goron",
@@ -214,13 +232,13 @@
          "type":"hinttable",
          "elementId":"4c1b24c3e3954038b14f4daa3656e0b5",
          "position":[
-            292,
-            4
+            301,
+            8
          ],
          "hintType":"sometimes",
-         "hintNumber":5,
+         "hintNumber":4,
          "columns":1,
-         "width":175,
+         "width":234,
          "padding":"2px",
          "labels":"sometimes",
          "color":"#ffffff",
@@ -233,26 +251,71 @@
          "dual":false
       },
       {
-         "id":"df889a8fd561475782172035596398ef",
+         "id":"f481da1510234668b41eafde66bd8122",
+         "type":"hinttable",
+         "elementId":"4c1b24c3e3954038b14f4daa3656e0b5",
+         "position":[
+            411,
+            8
+         ],
+         "hintType":"sometimes",
+         "hintNumber":2,
+         "columns":1,
+         "width":234,
+         "padding":"2px",
+         "labels":"dual",
+         "color":"#ffffff",
+         "backgroundColor":"#333333",
+         "showIcon":true,
+         "inverted":false,
+         "showBoss":true,
+         "showItems":true,
+         "displayName":"Dual Hints",
+         "dual":true
+      },
+      {
+         "id":"2d8e4b6f1c3a4e5f9a7b0c1d2e3f4a5b",
          "type":"table",
          "position":[
-            292,
-            190
+            297,
+            256
          ],
-         "columns":4,
-         "padding":"2px 4px",
+         "columns":2,
+         "padding":"7px 2px",
          "elements":[
             "gs_30",
             "sometimes",
-            "skull_mask",
-            "sometimes",
             "gs_40",
+            "sometimes",
+            "gs_50",
+            "sometimes"
+         ],
+         "elementsSize":[
+            20,
+            20
+         ],
+         "displayName":"House of Skulltula Hints",
+         "elementId":"a081121b16f84366bf16e16ca90cd23f"
+      },
+      {
+         "id":"df889a8fd561475782172035596398ef",
+         "type":"table",
+         "position":[
+            297,
+            314
+         ],
+         "columns":2,
+         "padding":"7px 2px",
+         "elements":[
+            "always_skull_mask",
             "sometimes",
             "biggoron",
             "sometimes",
-            "gs_50",
-            "sometimes",
             "frogs",
+            "sometimes",
+            "always_burning_kak",
+            "sometimes",
+            "always_ocarina_of_time",
             "sometimes"
          ],
          "elementsSize":[
@@ -267,8 +330,8 @@
          "type":"element",
          "elementId":"d055616ee0314701a6d1471c0a5595ff",
          "position":[
-            375,
-            195
+            406,
+            268
          ],
          "size":[
             25,
@@ -285,17 +348,55 @@
          "displayName":"Skulltula Counter"
       },
       {
+         "id":"5bf665e5b4df49a5926e24d54dfb2823",
+         "type":"element",
+         "elementId":"7e42db024fa24e879e503e803c4a5e87",
+         "position":[
+            476,
+            10
+         ],
+         "size":[
+            20,
+            20
+         ],
+         "receiver":false,
+         "dragCurrent":false,
+         "selectedStartingIndex":0,
+         "countConfig":[
+            0,
+            1
+         ],
+         "labelStartingIndex":0,
+         "displayName":"Light Arrows Icon"
+      },
+      {
+         "id":"1df12da02c1a43fe9dd6473b96124822",
+         "type":"locationhint",
+         "elementId":"4c1b24c3e3954038b14f4daa3656e0b5",
+         "position":[
+            475,
+            34
+         ],
+         "labels":"locations",
+         "width":326,
+         "color":"#ffffff",
+         "backgroundColor":"#8a6d00",
+         "showBoss":false,
+         "showItems":false,
+         "displayName":"Light Arrows Hint (Dampe's Diary)"
+      },
+      {
          "id":"273870ce25414299a6305db007807b4e",
          "type":"hinttable",
          "elementId":"4c1b24c3e3954038b14f4daa3656e0b5",
          "position":[
-            426,
-            4
+            503,
+            8
          ],
          "hintType":"location",
-         "hintNumber":5,
+         "hintNumber":4,
          "columns":1,
-         "width":310,
+         "width":350,
          "padding":"2px",
          "labels":"locations",
          "color":"#ffffff",
@@ -304,20 +405,24 @@
          "inverted":false,
          "showBoss":true,
          "showItems":true,
-         "displayName":"Path Hints"
+         "displayName":"Path Hints",
+         "bossElements":[
+            "boss_initials",
+            "other_path_goals"
+         ]
       },
       {
          "id":"9b4efc9066574c9ab8a46d79b6349e26",
          "type":"hinttable",
          "elementId":"4c1b24c3e3954038b14f4daa3656e0b5",
          "position":[
-            560,
-            4
+            613,
+            8
          ],
          "hintType":"location",
          "hintNumber":3,
          "columns":1,
-         "width":310,
+         "width":350,
          "padding":"2px",
          "labels":"locations",
          "color":"#ffffff",
@@ -327,6 +432,114 @@
          "showBoss":false,
          "showItems":false,
          "displayName":"Foolish Locations"
+      }
+   ],
+   "elements":[
+      {
+         "id":"cbd17da2c3de4a9caa2ab85af333f605",
+         "type":"simple",
+         "name":"always_skull_mask",
+         "displayName":"Always Hint - Skull Mask",
+         "label":"",
+         "labelStartingIndex":0,
+         "size":[
+            25,
+            25
+         ],
+         "icons":[
+            "skull_mask_32x32.png"
+         ],
+         "countConfig":[
+            0,
+            1
+         ],
+         "receiver":false,
+         "selectedStartingIndex":0
+      },
+      {
+         "id":"3fec293fb45745b9acaac4ae7ca9c04f",
+         "type":"simple",
+         "name":"always_burning_kak",
+         "displayName":"Always Hint - Burning Kakariko",
+         "label":"",
+         "labelStartingIndex":0,
+         "size":[
+            25,
+            25
+         ],
+         "icons":[
+            "song_nocturne_32x32.png"
+         ],
+         "countConfig":[
+            0,
+            1
+         ],
+         "receiver":false,
+         "selectedStartingIndex":0
+      },
+      {
+         "id":"03a56f60dee44206818ca47af75d31bf",
+         "type":"simple",
+         "name":"always_ocarina_of_time",
+         "displayName":"Always Hint - Song from Ocarina of Time",
+         "label":"",
+         "labelStartingIndex":0,
+         "size":[
+            25,
+            25
+         ],
+         "icons":[
+            "ocarina_time_32x32.png"
+         ],
+         "countConfig":[
+            0,
+            1
+         ],
+         "receiver":false,
+         "selectedStartingIndex":0
+      },
+      {
+         "id":"7e42db024fa24e879e503e803c4a5e87",
+         "type":"simple",
+         "name":"dampe_light_arrows",
+         "displayName":"Dampe's Diary - Light Arrows",
+         "label":"",
+         "labelStartingIndex":0,
+         "size":[
+            25,
+            25
+         ],
+         "icons":[
+            "light_arrows_32x32.png"
+         ],
+         "countConfig":[
+            0,
+            1
+         ],
+         "receiver":false,
+         "selectedStartingIndex":0
+      },
+      {
+         "id":"f5065bdbaa9949b9a4283304881bcb1d",
+         "type":"simple",
+         "name":"other_path_goals",
+         "displayName":"Path Goals - Evil's Bane and the Hero",
+         "label":"",
+         "labelStartingIndex":0,
+         "size":[
+            25,
+            25
+         ],
+         "icons":[
+            "light_arrows_32x32.png",
+            "single_triforce_32x32.png"
+         ],
+         "countConfig":[
+            0,
+            1
+         ],
+         "receiver":false,
+         "selectedStartingIndex":0
       }
    ]
 }
