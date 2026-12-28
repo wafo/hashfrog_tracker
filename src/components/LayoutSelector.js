@@ -7,12 +7,12 @@ import { isValidLayout } from "../utils/layout-validation";
 import { readFileAsText } from "../utils/utils";
 
 // Layouts
-import hashfrogJSON from "../layouts/hashfrog.json";
-import hashfrogMentorJSON from "../layouts/HashFrogMentor.json";
-import leagueS10JSON from "../layouts/LeagueS10.json"
-import hashfrogSawsJSON from "../layouts/HashFrogSAWS.json";
-import linsoJSON from "../layouts/linso.json";
-import escapefromkakJSON from "../layouts/escapefromkak.json";
+import tournamentS10Layout from "../layouts/hashfrog-tournament-s10.json";
+import mentor2026Layout from "../layouts/hashfrog-mentor-2026.json";
+import leagueS10Layout from "../layouts/hashfrog-league-s10.json";
+import SAWSBeginnerLayout from "../layouts/hashfrog-saws-beginner.json";
+import escapeFromKakLayout from "../layouts/hashfrog-escape-from-kak.json";
+import linsoLayout from "../layouts/hashfrog-linso.json";
 
 const LayoutSelector = () => {
   const [key, setKey] = useState(Math.random());
@@ -56,26 +56,26 @@ const LayoutSelector = () => {
     selected => {
       let selectedLayout = null;
       switch (selected) {
-        case "hashfrog":
-          selectedLayout = hashfrogJSON;
+        case "tournamentS10":
+          selectedLayout = tournamentS10Layout;
           break;
-        case "linso":
-          selectedLayout = linsoJSON;
-          break;
-        case "escapefromkak":
-          selectedLayout = escapefromkakJSON;
-          break;
-        case "hashfrogSaws":
-          selectedLayout = hashfrogSawsJSON;
-          break;
-        case "hashfrogMentor":
-          selectedLayout = hashfrogMentorJSON;
+        case "mentor2026":
+          selectedLayout = mentor2026Layout;
           break;
         case "leagueS10":
-          selectedLayout = leagueS10JSON;
+          selectedLayout = leagueS10Layout;
+          break;
+        case "SAWSBeginner":
+          selectedLayout = SAWSBeginnerLayout;
+          break;
+        case "escapeFromKak":
+          selectedLayout = escapeFromKakLayout;
+          break;
+        case "linso":
+          selectedLayout = linsoLayout;
           break;
         default:
-          selectedLayout = hashfrogJSON;
+          selectedLayout = tournamentS10Layout;
           break;
       }
       setImportError(null);
@@ -118,20 +118,14 @@ const LayoutSelector = () => {
       <h5>Layout Presets</h5>
       <ul className="list-unstyled list-horizontal">
         <li>
-          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("hashfrog")}>
-            HashFrog
+          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("tournamentS10")}>
+            Tournament S10
           </button>
         </li>
         <li className="list-divider">|</li>
         <li>
-          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("linso")}>
-            LinSo Like
-          </button>
-        </li>
-        <li className="list-divider">|</li>
-        <li>
-          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("hashfrogMentor")}>
-            HashFrog Mentor
+          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("mentor2026")}>
+            Mentor 2026
           </button>
         </li>
         <li className="list-divider">|</li>
@@ -142,14 +136,20 @@ const LayoutSelector = () => {
         </li>
         <li className="list-divider">|</li>
         <li>
-          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("hashfrogSaws")}>
-            HashFrog SAWS
+          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("SAWSBeginner")}>
+            SAWS Beginner
           </button>
         </li>
         <li className="list-divider">|</li>
         <li>
-          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("escapefromkak")}>
-            EscapeFromKak
+          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("escapeFromKak")}>
+            Escape From Kak
+          </button>
+        </li>
+        <li className="list-divider">|</li>
+        <li>
+          <button type="button" className="btn btn-link btm-sm p-0" onClick={() => applyPreset("linso")}>
+            LinSo Like
           </button>
         </li>
       </ul>

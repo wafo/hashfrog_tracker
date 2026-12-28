@@ -3,7 +3,7 @@ import { useCallback, useMemo, useState } from "react";
 import Alert from "react-bootstrap/Alert";
 import { useLayout } from "../../context/layoutContext";
 import useDebounce from "../../hooks/useDebounce";
-import baseLayout from "../../layouts/base.json";
+import baseLayout from "../../layouts/hashfrog-base.json";
 import { isValidLayout } from "../../utils/layout-validation";
 import { generateId, readFileAsText } from "../../utils/utils";
 import Layout from "../Layout";

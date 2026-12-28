@@ -1,19 +1,26 @@
 import { isValidLayout } from "./layout-validation";
 
-import baseLayout from "../layouts/base.json";
-import escapefromkakLayout from "../layouts/escapefromkak.json";
-import hashfrogLayout from "../layouts/hashfrog.json";
-import hashfrogMentorLayout from "../layouts/HashFrogMentor.json";
-import hashfrogSawsLayout from "../layouts/HashFrogSAWS.json";
-import linsoLayout from "../layouts/linso.json";
+import baseLayout from "../layouts/hashfrog-base.json";
+import tournamentS10Layout from "../layouts/hashfrog-tournament-s10.json";
+import mentor2026Layout from "../layouts/hashfrog-mentor-2026.json";
+import leagueS10Layout from "../layouts/hashfrog-league-s10.json";
+import SAWSBeginnerLayout from "../layouts/hashfrog-saws-beginner.json";
+import escapeFromKakLayout from "../layouts/hashfrog-escape-from-kak.json";
+import linsoLayout from "../layouts/hashfrog-linso.json";
 
 describe("isValidLayout", () => {
   it("accepts every bundled layout", () => {
-    [baseLayout, hashfrogLayout, hashfrogMentorLayout, hashfrogSawsLayout, linsoLayout, escapefromkakLayout].forEach(
-      layout => {
+    [
+      baseLayout,
+      tournamentS10Layout,
+      mentor2026Layout,
+      leagueS10Layout,
+      SAWSBeginnerLayout,
+      escapeFromKakLayout,
+      linsoLayout,
+    ].forEach(layout => {
         expect(isValidLayout(layout)).toBe(true);
-      },
-    );
+    });
   });
 
   it("accepts a minimal valid layout", () => {
