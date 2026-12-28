@@ -1,6 +1,6 @@
 import { createContext, useContext, useReducer } from "react";
 
-import defaultLayout from "../layouts/hashfrog.json";
+import defaultLayout from "../layouts/hashfrog-tournament-s10.json";
 import { isValidLayout } from "../utils/layout-validation";
 import { readJSON, writeJSON } from "../utils/safe-storage";
 
